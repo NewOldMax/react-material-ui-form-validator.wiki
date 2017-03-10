@@ -1,4 +1,5 @@
-Example:
+If you want to validate inputs with ``onBlur`` event, you can do this following way:
+
 ````javascript
 import React from 'react';
 import RaisedButton from 'material-ui/RaisedButton';
