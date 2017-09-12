@@ -132,8 +132,8 @@ class App extends React.Component {
                 <br />
                 <br />
                 <br />
-                <RaisedButton label="previous" onTouchTap={this.prevStep} style={{ marginRight: '16px' }} primary disabled={step === 1} />
-                <RaisedButton label={step < 3 ? 'next' : 'submit'} onTouchTap={step < 3 ? this.nextStep : this.submit} primary disabled={disabled} />
+                <RaisedButton label="previous" onClick={this.prevStep} style={{ marginRight: '16px' }} primary disabled={step === 1} />
+                <RaisedButton label={step < 3 ? 'next' : 'submit'} onClick={step < 3 ? this.nextStep : this.submit} primary disabled={disabled} />
             </ValidatorForm>
         );
     }
