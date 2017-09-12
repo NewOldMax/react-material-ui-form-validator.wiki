@@ -22,7 +22,8 @@ export default class SomeComponent extends React.Component {
     }
 
     handleBlur(event) {
-        this.refs[event.target.name].validate(event.target.value); // set true as second parameter to onBlur required validation
+        // set true as second parameter to onBlur required validation
+        this.refs[event.target.name].validate(event.target.value);
     }
 
     handleSubmit() {
