@@ -1,4 +1,4 @@
-If you want to validate inputs with ``onBlur`` event, you can do this following way:
+If you want to validate inputs with ``onBlur`` event, you can do this following way (if you want to use ``required`` validation rule with ``onBlur`` you should add ``true`` as second parameter to ``validate`` function):
 
 ````javascript
 import React from 'react';
@@ -22,7 +22,7 @@ export default class SomeComponent extends React.Component {
     }
 
     handleBlur(event) {
-        this.refs[event.target.name].validate(event.target.value);
+        this.refs[event.target.name].validate(event.target.value); // set true as second parameter to onBlur required validation
     }
 
     handleSubmit() {
