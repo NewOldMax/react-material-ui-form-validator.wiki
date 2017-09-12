@@ -46,7 +46,7 @@ export default class SomeComponent extends React.Component {
                     validators={['isEmail', 'required']}
                     errorMessages={['wrong email', 'this field is required']}
                 />
-                <RaisedButton onTouchTap={() => this.refs.form.submit()} />
+                <RaisedButton onClick={() => this.refs.form.submit()} />
             </ValidatorForm>
         );
     }
