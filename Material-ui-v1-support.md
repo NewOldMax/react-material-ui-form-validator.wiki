@@ -1,9 +1,9 @@
 Currently it's beta support, you can install it by `npm i react-material-ui-form-validator@next`.
 
 It supports:
-+ `TextField`
-+ `Select` (not tested)
-+ `Autocomplete` (not tested)
+- [x] `TextField`
+- [ ] `Select` (not tested)
+- [ ] `Autocomplete` (not tested)
 
 ````javascript
 <TextValidator
