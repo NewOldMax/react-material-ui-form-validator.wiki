@@ -3,7 +3,8 @@ If you want to validate inputs with ``onBlur`` event, you can do this following 
 ````javascript
 import React from 'react';
 import RaisedButton from 'material-ui/RaisedButton';
-import { ValidatorForm, TextValidator } from 'react-material-ui-form-validator';
+import { ValidatorForm } from 'react-form-validator-core';
+import { TextValidator } from 'react-material-ui-form-validator';
 
 export default class SomeComponent extends React.Component {
 
