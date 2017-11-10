@@ -2,7 +2,7 @@ Currently it's beta support, you can install it by `npm i react-material-ui-form
 
 It supports:
 - [x] `TextField`
-- [ ] `Select` (not tested)
+- [x] `Select` (waiting for standalone component)
 - [ ] `Autocomplete` (not tested)
 
 ````javascript
@@ -15,14 +15,17 @@ It supports:
     onChange={this.onChange}
 />
 
+const CustomControl = () => <FormControl someProps />;
+const CustomLabel = () => <InputLabel>Country</InputLabel>;
+
 <SelectValidator
     name="country"
     validators={['required']}
     errorMessages={['required field']}
     value={data.country}
     onChange={this.onChange}
-    formControl={<FormControl />}
-    inputLabel={<InputLabel>Country</InputLabel>}
+    formControl={CustomControl}
+    inputLabel={CustomLabel }
 >
     {options}
 </SelectValidator>
