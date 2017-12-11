@@ -20,12 +20,16 @@ const CustomLabel = () => <InputLabel>Country</InputLabel>;
 
 <SelectValidator
     name="country"
+    label="Country select"
     validators={['required']}
     errorMessages={['required field']}
     value={data.country}
     onChange={this.onChange}
-    formControl={CustomControl}
-    inputLabel={CustomLabel }
+    SelectProps={{
+        MenuProps: {
+            className: classes.menu,
+        },
+    }}
 >
     {options}
 </SelectValidator>
