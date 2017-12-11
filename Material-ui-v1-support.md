@@ -2,7 +2,7 @@ Currently it's beta support, you can install it by `npm i react-material-ui-form
 
 It supports:
 - [x] `TextField`
-- [x] `Select` (waiting for standalone component)
+- [x] `Select`
 - [ ] `Autocomplete` (not tested)
 
 ````javascript
