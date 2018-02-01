@@ -3,7 +3,8 @@ Currently it's beta support, you can install it by `npm i react-material-ui-form
 It supports:
 - [x] `TextField`
 - [x] `Select`
-- [ ] `Autocomplete` (not tested)
+
+Autocomplete isn't supported because material-ui v1 doesn't implement it, so you must create AutoComplete validator by yourself.
 
 ````javascript
 <TextValidator
@@ -33,15 +34,5 @@ const CustomLabel = () => <InputLabel>Country</InputLabel>;
 >
     {options}
 </SelectValidator>
-
-<AutoCompleteValidator
-    name="customer"
-    label="Email"
-    validators={['required']}
-    errorMessages={['required field']}
-    value={data.customer}
-    onChange={this.onChange}
-    autosuggestProps={...autosuggestProps} // <--- check the material-ui v1 autocomplete example
-/>
 
 ````
