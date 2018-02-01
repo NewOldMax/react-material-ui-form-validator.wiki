@@ -3,8 +3,7 @@
 ````javascript
 import React from 'react';
 import RaisedButton from 'material-ui/RaisedButton';
-import { ValidatorForm } from 'react-form-validator-core';
-import { TextValidator } from 'react-material-ui-form-validator';
+import { TextValidator, ValidatorForm } from 'react-material-ui-form-validator';
 
 const errorStyle = {
     position: 'absolute',
