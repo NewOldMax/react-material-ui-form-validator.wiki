@@ -31,7 +31,7 @@ export default ValidatedDatePicker;
 
 ````javascript
 import React from "react";
-import Button from "material-ui/Button";
+import Button from "@material-ui/core/Button";
 import { ValidatorForm } from "react-material-ui-form-validator";
 import ValidatedDatePickerfrom "./ValidatedDatePicker";
 
