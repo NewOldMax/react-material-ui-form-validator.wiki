@@ -16,9 +16,6 @@ Autocomplete isn't supported because material-ui v1 doesn't implement it, so you
     onChange={this.onChange}
 />
 
-const CustomControl = () => <FormControl someProps />;
-const CustomLabel = () => <InputLabel>Country</InputLabel>;
-
 <SelectValidator
     name="country"
     label="Country select"
