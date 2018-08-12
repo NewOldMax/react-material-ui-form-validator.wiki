@@ -33,7 +33,7 @@ export default ValidatedDatePicker;
 import React from "react";
 import Button from "@material-ui/core/Button";
 import { ValidatorForm } from "react-material-ui-form-validator";
-import ValidatedDatePickerfrom "./ValidatedDatePicker";
+import ValidatedDatePicker from "./ValidatedDatePicker";
 
 class MyForm extends React.Component {
   state = {
@@ -52,7 +52,7 @@ class MyForm extends React.Component {
     const { date } = this.state;
     return (
       <ValidatorForm ref="form" onSubmit={this.handleSubmit}>
-        <Picker
+        <ValidatedDatePicker
           label="date"
           onChange={this.handleDateChange}
           name="date"
