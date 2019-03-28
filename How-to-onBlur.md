@@ -1,5 +1,7 @@
 If you want to validate inputs with ``onBlur`` event, you can do this following way (if you want to use ``required`` validation rule with ``onBlur`` you should add ``true`` as second parameter to ``validate`` function):
 
+https://codesandbox.io/s/moj233r2lx
+
 ````javascript
 import React from "react";
 import Button from "@material-ui/core/Button";
@@ -48,6 +50,7 @@ export default class SomeComponent extends React.Component {
           validators={["isEmail", "required"]}
           errorMessages={["wrong email", "this field is required"]}
         />
+        <br />
         <Button onClick={() => this.form.submit()}>submit</Button>
       </ValidatorForm>
     );
