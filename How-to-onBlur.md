@@ -6,27 +6,22 @@ import RaisedButton from 'material-ui/RaisedButton';
 import { TextValidator, ValidatorForm  } from 'react-material-ui-form-validator';
 
 export default class SomeComponent extends React.Component {
-
-    constructor() {
-        super();
-        this.state = { data: {} };
-        this.handleValue = this.handleValue.bind(this);
-        this.handleBlur = this.handleBlur.bind(this);
-        this.handleSubmit = this.handleSubmit.bind(this);
+    state = {
+       data: { email: '' },
     }
 
-    handleValue(event) {
+    handleValue = (event) => {
         const { data } = this.state.data;
         data[event.target.name] = event.target.value;
         this.setState({ data });
     }
 
-    handleBlur(event) {
+    handleBlur = (event) => {
         // set true as second parameter to onBlur required validation
-        this.refs[event.target.name].validate(event.target.value);
+        this.[event.target.name].validate(event.target.value);
     }
 
-    handleSubmit() {
+    handleSubmit = () => {
         // your submit logic
     }
 
@@ -34,11 +29,12 @@ export default class SomeComponent extends React.Component {
         const { data } = this.state;
         return (
             <ValidatorForm
+                ref={r => (this.form = r)}
                 onSubmit={this.handleSubmit}
                 instantValidate={false}
             >
                 <TextValidator
-                    ref="email"
+                    ref=(r => (this.email = r))
                     name="email"
                     value={data.email}
                     onBlur={this.handleBlur}
@@ -46,7 +42,7 @@ export default class SomeComponent extends React.Component {
                     validators={['isEmail', 'required']}
                     errorMessages={['wrong email', 'this field is required']}
                 />
-                <RaisedButton onClick={() => this.refs.form.submit()} />
+                <RaisedButton onClick={() => this.form.submit()} />
             </ValidatorForm>
         );
     }
