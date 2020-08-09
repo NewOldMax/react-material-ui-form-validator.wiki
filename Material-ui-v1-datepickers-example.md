@@ -6,7 +6,7 @@ import { DatePicker } from "material-ui-pickers";
 import { ValidatorComponent } from "react-material-ui-form-validator";
 
 class ValidatedDatePicker extends ValidatorComponent {
-  render() {
+  renderValidatorComponent() {
     const {
       errorMessages,
       validators,
