@@ -1,7 +1,7 @@
 - [x] `TextField`
 - [x] `Select`
 
-Autocomplete isn't supported because material-ui v1 doesn't implement it, so you must create AutoComplete validator by yourself.
+Autocomplete isn't supported because material-ui v1-v5 (@mui/material) doesn't implement it, so you must create AutoComplete validator by yourself.
 
 ````javascript
 <TextValidator
