@@ -4,7 +4,7 @@ https://codesandbox.io/s/moj233r2lx
 
 ````javascript
 import React from "react";
-import Button from "@material-ui/core/Button";
+import Button from "@mui/material/Button";
 import { TextValidator, ValidatorForm } from "react-material-ui-form-validator";
 
 export default class SomeComponent extends React.Component {
